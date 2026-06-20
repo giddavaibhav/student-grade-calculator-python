@@ -1,0 +1,161 @@
+STUDENT GRADE CALCULATOR - TEST CASES
+
+========================================
+
+Test Case 1
+
+Input:
+
+Name: Hari
+
+Marks: 95
+
+Expected Output:
+
+Grade: A
+
+Message: Excellent! Outstanding Performance! 🌟
+
+Status: PASS
+
+========================================
+
+Test Case 2
+
+Input:
+
+Name: Vaibhav
+
+Marks: 85
+
+Expected Output:
+
+Grade: B
+
+Message: Great Job! Keep up the good work! 👍
+
+Status: PASS
+
+========================================
+
+Test Case 3
+
+Input:
+
+Name: Rahul
+
+Marks: 75
+
+Expected Output:
+
+Grade: C
+
+Message: Good effort! You can do even better! 💪
+
+Status: PASS
+
+========================================
+
+Test Case 4
+
+Input:
+
+Name: Sai
+
+Marks: 60
+
+Expected Output:
+
+Grade: D
+
+Message: Keep improving! 📈
+
+Status: PASS
+
+========================================
+
+Test Case 5
+
+Input:
+
+Name: Kiran
+
+Marks: 10
+
+Expected Output:
+
+Grade: F
+
+Message: Don't give up! Study Hard 💡
+
+Status: PASS
+
+========================================
+
+Test Case 6
+
+Input:
+
+Marks: -1
+
+Expected Output:
+
+Please enter a valid mark between 0 and 100.
+
+Status: PASS
+
+========================================
+
+Test Case 7
+
+Input:
+
+Marks: 1000
+
+Expected Output:
+
+Please enter a valid mark between 0 and 100.
+
+Status: PASS
+
+========================================
+
+Test Case 8
+
+Input:
+
+Marks: abc
+
+Expected Output:
+
+Please enter a valid integer.
+
+Status: PASS
+
+========================================
+
+Test Case 9
+
+Input:
+
+Calculate another student = yes
+
+Expected Output:
+
+Program continues execution.
+
+Status: PASS
+
+========================================
+
+Test Case 10
+
+Input:
+
+Calculate another student = no
+
+Expected Output:
+
+Thank you for using Student Grade Calculator!
+
+Status: PASS
